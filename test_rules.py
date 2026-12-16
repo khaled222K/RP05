@@ -18,6 +18,7 @@ LIMIT_CASES = [
 # booking_status(has_consent, hours_since_booking)  ->  "confirmed", "held" or "cancelled"
 SPECIAL_CASES = [
     (True, 5, "confirmed"),  # example: consent given
+    (False, 47, "held"),  # TC3 just before: no consent after 47 hours
     # add TC3 and TC4 here, one per line
 ]
 
