@@ -66,3 +66,23 @@ TC3 found the bug. `booking_status(False, 47)` gave `"cancelled"`, but the speci
 The wrong line was `rules.py` line 5: `CONSENT_HOLD_HOURS = 24`. We changed only this line to `CONSENT_HOLD_HOURS = 48`, and now all tests pass. The bug issue was closed by the fix pull request.
 
 ![pytest output before the fix: TC3 failed, assert 'cancelled' == 'held'](docs/images/tests-before-fix.png)
+
+## How to add a change
+
+1. Open an issue for the change, then create your own branch from the issue and use your name (for example `tests-saleh`).
+
+2. Commit your change with a clear message, then open a pull request and fill in the template.
+
+3. Ask a teammate to review it. The teammate approves and merges it into `main`. Never merge your own pull request.
+
+![The team workflow: issue, branch, commit, pull request, review, merge](docs/images/workflow.png)
+
+## Team
+
+**Moataz Al-Harthi** – Product Owner
+
+**Khaled Al-Otaibi** – Software Developer
+
+**Basel Al-Muqbil** – QA Tester
+
+**Saleh Al-Samaani** – QA Engineer
