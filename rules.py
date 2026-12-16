@@ -2,7 +2,7 @@
 
 BUS_SEATS = 45
 BOOKING_CLOSES_DAYS_BEFORE = 3
-CONSENT_HOLD_HOURS = 24
+CONSENT_HOLD_HOURS = 48
 
 
 def can_book(booked_seats: int, days_before_trip: int) -> str:
