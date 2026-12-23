@@ -88,3 +88,7 @@ The wrong line was `rules.py` line 5: `CONSENT_HOLD_HOURS = 24`. We changed only
 **Basel Al-Muqbil** – QA Tester
 
 **Saleh Al-Samaani** – QA Engineer
+
+## How we checked our work
+
+The project was reviewed with Claude Code to make sure we were on the right track.
