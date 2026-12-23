@@ -41,6 +41,8 @@ School Trip Seat Booking helps students book a seat on the 45-seat school trip b
 
 ## Run the tests
 
+We ran the tests with Python 3.13 and pytest 9.
+
 ```bash
 pip install pytest
 python -m pytest -v
